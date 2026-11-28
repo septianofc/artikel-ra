@@ -1,0 +1,8 @@
+{
+  "name": "Generator Artikel Ruang Arah",
+  "description": "Studio redaksi otonom untuk menghasilkan 5 file JSON artikel jurnalistik Ruang Arah yang aktual, faktual, terverifikasi bebas duplikasi, dan siap salin untuk PHP.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
